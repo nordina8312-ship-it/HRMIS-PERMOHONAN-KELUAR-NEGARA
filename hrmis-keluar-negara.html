@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panduan HRMIS: Permohonan Keluar Negara &amp; Tempoh Kelulusan Ketua Jabatan</title>
+  <meta name="description" content="Panduan lengkap cara mengisi Permohonan Perjalanan ke Luar Negara melalui HRMIS 2.0, dokumen sokongan, insurans SR.2.4.1, dan tempoh permohonan kepada Ketua Jabatan mengikut Pekeliling Am Bil. 2 Tahun 2026.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Utama Panduan HRMIS Keluar Negara">
+        <div class="brand-emblem" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="2" y1="12" x2="22" y2="12"/>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-kicker">Rujukan Sumber Manusia Sektor Awam</span>
+          <span class="brand-title">HRMIS: Permohonan Keluar Negara</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navigasi Utama">
+        <a href="#tempoh-mohon">Tempoh &amp; Kategori</a>
+        <a href="#cara-isi">Cara Isi HRMIS</a>
+        <a href="#kalkulator-tarikh">Kalkulator Tarikh</a>
+        <a href="#dokumen-insurans">Dokumen &amp; Insurans</a>
+        <a href="#soalan-lazim">Soalan Lazim</a>
+        <a href="index.html" class="nav-portal-link" title="Buka Portal Pekeliling CTG">Portal CTG</a>
+        <button type="button" class="btn-print-nav" id="printBtn" title="Cetak panduan HRMIS">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          <span>Cetak</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="circular-badges">
+            <span class="badge badge-gold">Pekeliling Am Bil. 2/2026</span>
+            <span class="badge badge-navy">HRMIS 2.0: Kemudahan Lain</span>
+            <span class="badge badge-navy">MyPPSM SR.2.4.1</span>
+            <span class="badge badge-navy">Ganti SPA Bil. 3/2012</span>
+          </div>
+          <h1>Panduan HRMIS &amp; Tatacara <span class="highlight-text">Permohonan Keluar Negara</span></h1>
+          <p class="hero-lead">
+            Panduan langkah demi langkah untuk pegawai perkhidmatan awam mengisi 
+            <strong>Permohonan Perjalanan ke Luar Negara</strong> melalui sistem HRMIS 2.0, 
+            beserta ketetapan <strong>tempoh masa permohonan kepada Ketua Jabatan</strong>, 
+            syarat Cuti Rehat, dan perlindungan insurans perjalanan.
+          </p>
+          <div class="hero-actions">
+            <a href="#cara-isi" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              Lihat Cara Isi di HRMIS
+            </a>
+            <a href="#kalkulator-tarikh" class="btn btn-outline">Kira Tarikh Akhir Hantar</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="Ringkasan Pantas Tempoh & Syarat">
+          <div class="card-header-bar">
+            <span class="dot"></span>
+            <span>Ringkasan Pantas Tempoh &amp; Syarat Wajib</span>
+          </div>
+          <div class="summary-stats">
+            <div class="stat-item">
+              <span class="stat-label">Tempoh Minimum (PA 2/2026)</span>
+              <strong class="stat-value">&ge; 7 Hari Bekerja <small>Sebelum Bertolak</small></strong>
+              <span class="stat-note">Berkuat kuasa 1 Julai 2026 (permohonan lengkap &amp; disokong)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">SOP Dalaman Agensi</span>
+              <strong class="stat-value">14 – 30 Hari <small>Lebih Awal</small></strong>
+              <span class="stat-note">Sebahagian kementerian/jabatan mengekalkan SOP 14–21 hari bekerja / 1 bulan</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Kelulusan Cuti Rehat</span>
+              <strong class="stat-value">Wajib Lulus <small>Sebelum Mohon</small></strong>
+              <span class="stat-note">Jika melibatkan hari bekerja (tidak wajib jika Cuti Umum sahaja)</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Insurans Kerajaan (SR.2.4.1)</span>
+              <strong class="stat-value">Maks. 31 Hari <small>/ 1&times; Setahun</small></strong>
+              <span class="stat-note">Tuntutan bayaran balik guna Lampiran SR.2.4.1(C)</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Search Bar Strip -->
+    <section class="search-strip" aria-label="Carian pantas panduan HRMIS">
+      <div class="container search-inner">
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="search" id="globalSearch" placeholder="Cari langkah HRMIS, tempoh, insurans (cth: 7 hari, blanket approval, Cuti Rehat, pasport, pembatalan)..." aria-label="Cari maklumat panduan HRMIS">
+          <button type="button" id="clearSearch" class="clear-search" hidden aria-label="Kosongkan carian">&times;</button>
+        </div>
+        <div class="search-meta" id="searchMeta">Menunjukkan semua bahagian panduan HRMIS</div>
+      </div>
+    </section>
+
+    <!-- Section 1: Tempoh Permohonan Kepada Ketua Jabatan & Kategori -->
+    <section class="section" id="tempoh-mohon">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 01</span>
+          <h2>Tempoh Permohonan Kepada Ketua Jabatan &amp; Kategori Urusan</h2>
+          <p>Fahami tempoh masa yang ditetapkan untuk menghantar permohonan kepada Pegawai Pelulus / Ketua Jabatan serta perbezaan antara kategori perjalanan di dalam HRMIS.</p>
+        </div>
+
+        <div class="category-tabs" role="tablist" aria-label="Kategori dan Tempoh Permohonan">
+          <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-tempoh" id="tab-tempoh" data-tab="tempoh">
+            <span class="tab-code">PA Bil. 2/2026 &amp; SOP Jabatan</span>
+            <span class="tab-name">Tempoh Mohon Kepada Ketua Jabatan</span>
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-persendirian" id="tab-persendirian" data-tab="persendirian">
+            <span class="tab-code">HRMIS: Kemudahan Lain</span>
+            <span class="tab-name">Persendirian Biasa vs Blanket Approval</span>
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-rasmi" id="tab-rasmi" data-tab="rasmi">
+            <span class="tab-code">Tugas Rasmi Kerajaan</span>
+            <span class="tab-name">Perjalanan Atas Urusan Rasmi</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Tempoh Permohonan -->
+        <div class="tab-panel active" role="tabpanel" id="panel-tempoh" aria-labelledby="tab-tempoh">
+          <div class="circular-detail-card searchable-block">
+            <div class="circular-doc-header">
+              <div>
+                <span class="doc-ref">Rujukan: Pekeliling Am Bilangan 2 Tahun 2026 (Berkuat Kuasa 1 Julai 2026)</span>
+                <h3>Tempoh Penghantaran Permohonan Kepada Pegawai Pelulus / Ketua Jabatan</h3>
+              </div>
+              <span class="authority-pill">Kuasa Melulus: Ketua Jabatan / Pelulus</span>
+            </div>
+
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>1. Ketetapan Asas Pekeliling Terkini</h4>
+                <ul class="check-list">
+                  <li><strong>Sekurang-kurangnya 7 Hari Bekerja:</strong> Di bawah <strong>Pekeliling Am Bilangan 2 Tahun 2026</strong> (yang membatalkan &amp; menggantikan Surat Pekeliling Am Bil. 3 Tahun 2012), permohonan lengkap yang telah disokong hendaklah dikemukakan kepada Pegawai Pelulus <strong>sekurang-kurangnya tujuh (7) hari bekerja sebelum tarikh mula perjalanan</strong>.</li>
+                  <li><strong>Kelulusan Cuti Terlebih Dahulu:</strong> Sekiranya perjalanan melibatkan hari bekerja, pegawai perlu mendapatkan kelulusan cuti (seperti Cuti Rehat) terlebih dahulu sebelum memulakan perjalanan dan sebelum permohonan keluar negara diproses.</li>
+                  <li><strong>Penurunan Kuasa Kelulusan:</strong> Ketua Setiausaha Kementerian atau Ketua Jabatan boleh menurunkan kuasa kelulusan kepada pegawai atasan Bahagian/Cawangan yang ditetapkan bagi melancarkan aliran kerja.</li>
+                </ul>
+              </div>
+
+              <div class="detail-box">
+                <h4>2. Amalan &amp; SOP Dalaman Kementerian / Jabatan</h4>
+                <ul class="check-list">
+                  <li><strong>14 – 21 Hari Bekerja / 1 Bulan Lebih Awal:</strong> Kebanyakan Kementerian, Jabatan, dan Universiti Awam menetapkan garis panduan pentadbiran dalaman (SOP) supaya permohonan dikemukakan <strong>14 hari bekerja</strong>, <strong>21 hari bekerja</strong>, atau <strong>30 hari (1 bulan)</strong> sebelum tarikh bertolak.</li>
+                  <li><strong>Tujuan Tempoh Tambahan:</strong> Memberi ruang mencukupi untuk semakan Pegawai Penyokong, Unit Sumber Manusia (HR), pengesahan tapisan keselamatan/negara tujuan, serta urusan insurans perjalanan.</li>
+                  <li class="item-warn"><strong>Kecemasan Tidak Dapat Dielakkan:</strong> Bagi kes kecemasan (cth. kematian atau kecemasan perubatan keluarga terdekat di luar negara), kemukakan segera berserta dokumen bukti untuk pertimbangan khas Ketua Jabatan.</li>
+                </ul>
+              </div>
+
+              <div class="detail-box full-width">
+                <h4>3. Prinsip Pemilihan Tempoh Untuk Pegawai</h4>
+                <div class="two-col-notes">
+                  <div class="callout-info">
+                    <strong>Patuhi Tempoh Lebih Awal:</strong> Walaupun dasar asas menetapkan minimum <strong>7 hari bekerja</strong>, pegawai digalakkan menghantar permohonan di HRMIS sekurang-kurangnya <strong>14 hingga 30 hari lebih awal</strong> atau mengikut piagam pelanggan/SOP dalaman jabatan masing-masing supaya tidak berlaku kelewatan kelulusan sebelum berlepas.
+                  </div>
+                  <div class="callout-success">
+                    <strong>Jangan Bertolak Tanpa Kelulusan:</strong> Pegawai dilarang memulakan perjalanan ke luar negara sebelum mendapat kelulusan rasmi daripada Ketua Jabatan/Pegawai Pelulus dalam sistem HRMIS atau borang rasmi (Lampiran 1 bagi agensi yang menggunakan borang).
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 2: Urusan Persendirian Biasa vs Blanket Approval -->
+        <div class="tab-panel" role="tabpanel" id="panel-persendirian" aria-labelledby="tab-persendirian" hidden>
+          <div class="circular-detail-card searchable-block">
+            <div class="circular-doc-header">
+              <div>
+                <span class="doc-ref">Rujukan: Submodul Kemudahan Lain — HRMIS 2.0 (JPA)</span>
+                <h3>Kategori Permohonan Atas Urusan Persendirian Dalam HRMIS</h3>
+              </div>
+              <span class="authority-pill">2 Pilihan Kategori Di HRMIS</span>
+            </div>
+
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>1. Urusan Persendirian (Biasa)</h4>
+                <ul class="check-list">
+                  <li><strong>Skop Perjalanan:</strong> Untuk melancong, menunaikan Umrah/Haji, melawat keluarga, atau urusan peribadi ke mana-mana negara yang dibenarkan oleh Kementerian Dalam Negeri (KDN).</li>
+                  <li><strong>Negara Sekatan/Larangan:</strong> Perjalanan ke negara yang dilarang/disekat (seperti Israel dan Korea Utara) adalah tidak dibenarkan tanpa kelulusan khas pihak berkuasa berkaitan.</li>
+                  <li><strong>Syarat Cuti:</strong> Wajib memohon dan meluluskan <strong>Cuti Rehat</strong> dalam HRMIS sekiranya perjalanan jatuh pada hari bekerja.</li>
+                </ul>
+              </div>
+
+              <div class="detail-box">
+                <h4>2. Urusan Persendirian — <em>Blanket Approval</em></h4>
+                <ul class="check-list">
+                  <li><strong>Khusus Negara Jiran Bersempadan:</strong> Disediakan hanya untuk pegawai yang <strong>kerap berulang-alik</strong> ke <strong>Singapura, Thailand, atau Brunei</strong> atas urusan tertentu (contohnya menetap di sempadan atau urusan keluarga berkala).</li>
+                  <li><strong>Tempoh Sah Laku:</strong> Kelulusan menyeluruh boleh dipertimbangkan oleh Ketua Jabatan untuk tempoh <strong>satu (1) tahun</strong> atau sehingga <strong>31 Disember tahun berkenaan</strong>.</li>
+                  <li class="item-warn"><strong>Larangan Salah Guna:</strong> Jika tujuan anda ke Singapura, Thailand, atau Brunei hanyalah untuk <strong>melancong biasa</strong> atau sekali-sekala, anda <strong>tidak boleh</strong> memilih <em>Blanket Approval</em> — pilih kategori <strong>Urusan Persendirian Biasa</strong>.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel 3: Urusan Rasmi -->
+        <div class="tab-panel" role="tabpanel" id="panel-rasmi" aria-labelledby="tab-rasmi" hidden>
+          <div class="circular-detail-card searchable-block">
+            <div class="circular-doc-header">
+              <div>
+                <span class="doc-ref">Rujukan: Peraturan Perjalanan Tugas Rasmi Kerajaan &amp; Pekeliling Perbendaharaan</span>
+                <h3>Permohonan Perjalanan Ke Luar Negara Atas Urusan Rasmi</h3>
+              </div>
+              <span class="authority-pill">Kuasa Melulus: Ketua Jabatan / KSU / KSN</span>
+            </div>
+
+            <div class="detail-grid">
+              <div class="detail-box">
+                <h4>1. Skop &amp; Saluran Permohonan</h4>
+                <ul class="check-list">
+                  <li><strong>Bukan Di Bawah Submodul Persendirian:</strong> Perjalanan atas tugas rasmi (mesyuarat antarabangsa, persidangan, kursus, seminar, lawatan kerja rasmi) <strong>tidak dipohon</strong> melalui submodul Urusan Persendirian di HRMIS.</li>
+                  <li><strong>Peringkat Kelulusan:</strong> Tertakluk kepada kelulusan rasmi Ketua Jabatan, Ketua Setiausaha (KSU) Kementerian, Ketua Setiausaha Negara (KSN) atau Perdana Menteri bergantung kepada gred jawatan, jenis program, dan sumber pembiayaan semasa.</li>
+                </ul>
+              </div>
+
+              <div class="detail-box">
+                <h4>2. Keperluan Pentadbiran &amp; Kewangan</h4>
+                <ul class="check-list">
+                  <li><strong>Surat Jemputan &amp; Kertas Cadangan:</strong> Sertakan surat arahan/jemputan rasmi, kertas kerja justifikasi penyertaan, dan pengesahan peruntukan kewangan (atau tajaan).</li>
+                  <li><strong>Pasport Rasmi &amp; Tuntutan:</strong> Urusan pengeluaran pasport rasmi (jika berkenaan), tempahan penerbangan melalui waran perjalanan udara awam (WPUA), serta tuntutan elaun di luar negara diselaraskan melalui Bahagian Pentadbiran &amp; Kewangan agensi.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Cara-cara Mengisi Permohonan Di HRMIS 2.0 -->
+    <section class="section section-alt" id="cara-isi">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 02</span>
+          <h2>Cara-Cara Mengisi Permohonan Keluar Negara di HRMIS 2.0</h2>
+          <p>Ikuti tiga fasa utama di bawah daripada permohonan Cuti Rehat, pengisian borang mengikut tab dalam HRMIS, sehingga semakan dan cetakan surat kelulusan.</p>
+        </div>
+
+        <!-- Fasa A & B Pathway Cards -->
+        <div class="hrmis-phases-grid">
+          <article class="phase-card searchable-block">
+            <div class="phase-badge">Fasa 1 — Sebelum Mohon Keluar Negara</div>
+            <h3>Mohon &amp; Luluskan Cuti Rehat (Jika Hari Bekerja)</h3>
+            <p class="phase-desc">Langkah ini <strong>wajib</strong> dilakukan terlebih dahulu sekiranya tarikh perjalanan anda melibatkan sekurang-kurangnya satu (1) hari bekerja biasa.</p>
+            <div class="menu-path-box" aria-label="Laluan Menu Cuti HRMIS">
+              <span class="path-label">Laluan Menu HRMIS 2.0:</span>
+              <code>Pengurusan Saraan, Faedah dan Ganjaran</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Submodul Pengurusan Cuti</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Permohonan Cuti</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Pemohon Cuti</code>
+            </div>
+            <ol class="compact-steps">
+              <li>Pilih Kategori Cuti: <strong>Cuti Kerana Perkhidmatan</strong> dan Jenis Cuti: <strong>Cuti Rehat</strong>.</li>
+              <li>Masukkan tarikh mula dan tamat cuti yang merangkumi hari bekerja sepanjang berada di luar negara.</li>
+              <li>Pada ruangan <strong>Sebab Bercuti</strong>, nyatakan negara destinasi dan tujuan (cth: <em>"Melancong bersama keluarga ke Jepun"</em>).</li>
+              <li>Klik <strong>Hantar</strong> dan pastikan cuti mendapat status <strong>Diluluskan</strong> oleh Pelulus Cuti sebelum meneruskan Fasa 2.</li>
+            </ol>
+            <div class="callout-info">
+              <strong>Pengecualian:</strong> Jika keseluruhan perjalanan jatuh pada <strong>Hari Kelepasan Am / Hujung Minggu sahaja</strong> (tiada hari bekerja terlibat), anda tidak perlu memohon Cuti Rehat dan boleh terus ke Fasa 2.
+            </div>
+          </article>
+
+          <article class="phase-card searchable-block">
+            <div class="phase-badge">Fasa 2 — Submodul Kemudahan Lain</div>
+            <h3>Akses Borang Permohonan Perjalanan ke Luar Negara</h3>
+            <p class="phase-desc">Setelah Cuti Rehat diluluskan (jika berkaitan), teruskan ke modul khusus perjalanan luar negara di dalam HRMIS 2.0.</p>
+            <div class="menu-path-box" aria-label="Laluan Menu Keluar Negara HRMIS">
+              <span class="path-label">Laluan Menu HRMIS 2.0:</span>
+              <code>Pengurusan Saraan, Faedah dan Ganjaran</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Submodul Kemudahan Lain</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Permohonan Perjalanan ke Luar Negara Atas Urusan Persendirian</code>
+              <span class="path-arrow">&rarr;</span>
+              <code>Permohonan dan Rekod Perjalanan ke Luar Negara</code>
+            </div>
+            <ol class="compact-steps">
+              <li>Klik butang <strong>Tambah / Permohonan Baru</strong> pada paparan senarai rekod.</li>
+              <li>Lengkapkan maklumat asas pada tetingkap <em>Pop-up</em> (jika dipaparkan oleh sistem) untuk membuka borang bertab.</li>
+              <li>Isikan setiap tab borang dengan teliti (Bahagian I, Bahagian II, dan Bahagian III) seperti panduan interaktif di bawah.</li>
+              <li>Muat naik dokumen sokongan yang diwajibkan agensi, tandakan perakuan, dan klik <strong>Hantar</strong> kepada Ketua Jabatan / Pelulus.</li>
+            </ol>
+            <div class="callout-success">
+              <strong>Tip Semakan:</strong> Pastikan tarikh perjalanan dan tarikh Cuti Rehat yang dipautkan adalah <strong>selari dan tepat</strong> bagi mengelakkan permohonan dipulangkan untuk pindaan.
+            </div>
+          </article>
+        </div>
+
+        <!-- Interactive HRMIS Form Tabs Walkthrough -->
+        <div class="hrmis-form-guide searchable-block">
+          <div class="form-guide-header">
+            <div>
+              <span class="doc-ref">Panduan Pengisian Medan Borang Dalam HRMIS</span>
+              <h3>Simulasi Paparan Tab Borang HRMIS (Bahagian I – III &amp; Pasca-Hantar)</h3>
+            </div>
+            <span class="authority-pill">Klik Setiap Tab Untuk Butiran Medan</span>
+          </div>
+
+          <div class="hrmis-subtabs" role="tablist" aria-label="Tab Borang HRMIS">
+            <button type="button" class="subtab-btn active" role="tab" aria-selected="true" data-subtab="bhg1">Bahagian I: Pemohon &amp; Cuti</button>
+            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-subtab="bhg2">Bahagian II: Maklumat Perjalanan</button>
+            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-subtab="bhg3">Bahagian III: Insurans &amp; Perakuan</button>
+            <button type="button" class="subtab-btn" role="tab" aria-selected="false" data-subtab="pasca">Fasa 3: Status, Pindaan &amp; Batal</button>
+          </div>
+
+          <div class="subtab-panels">
+            <div class="subtab-panel active" id="subtab-bhg1">
+              <div class="field-guide-grid">
+                <div class="field-guide-item">
+                  <span class="fg-label">1. Maklumat Pegawai (Auto-Papar)</span>
+                  <p>Nama penuh, No. Kad Pengenalan, Jawatan/Gred, dan Unit/Jabatan dipaparkan secara automatik daripada profil peribadi HRMIS. Pastikan maklumat penyelia/pelulus dalam carta aliran kerja adalah terkini.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">2. Jenis Urusan Permohonan</span>
+                  <p>Pilih <strong>Urusan Persendirian</strong> (untuk lawatan biasa/pelancongan/umrah) atau <strong>Urusan Persendirian (Blanket Approval)</strong> (hanya untuk pegawai yang kerap berulang-alik ke Singapura, Thailand, atau Brunei).</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">3. Pautan Rekod Cuti Rehat</span>
+                  <p>Pilih rekod <strong>Cuti Rehat yang telah diluluskan</strong> (jika melibatkan hari bekerja). Tarikh mula dan tamat cuti akan dipadankan dengan tempoh perjalanan anda.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">4. Aliran Kerja Penyokong / Pelulus</span>
+                  <p>Semak nama <strong>Pegawai Penyokong</strong> (jika terpakai di agensi anda) dan <strong>Pegawai Pelulus / Ketua Jabatan</strong> sebelum ke tab seterusnya.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="subtab-panel" id="subtab-bhg2" hidden>
+              <div class="field-guide-grid">
+                <div class="field-guide-item">
+                  <span class="fg-label">1. Tarikh Mula &amp; Tamat Perjalanan</span>
+                  <p>Masukkan tarikh sebenar bertolak keluar dari Malaysia dan tarikh pulang tiba di Malaysia. Jika perjalanan jatuh pada hujung minggu sebelum/selepas Cuti Rehat, masukkan julat penuh tarikh berada di luar negara.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">2. Negara &amp; Bandar / Destinasi</span>
+                  <p>Pilih negara destinasi daripada senarai KDN (jika melawat lebih daripada satu negara, tambah rekod negara berkaitan) serta nyatakan nama bandar utama.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">3. Tujuan Lawatan</span>
+                  <p>Nyatakan tujuan secara jelas dan ringkas, misalnya: <em>"Melancong bersama keluarga"</em>, <em>"Menunaikan ibadah Umrah"</em>, atau <em>"Menziarahi anak yang sedang belajar"</em>.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">4. Alamat Semasa di Luar Negara &amp; No. Telefon</span>
+                  <p>Masukkan alamat hotel penginapan atau alamat waris/tempat tinggal sementara di luar negara berserta nombor telefon bimbit (roaming/WhatsApp) atau waris terdekat yang boleh dihubungi.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="subtab-panel" id="subtab-bhg3" hidden>
+              <div class="field-guide-grid">
+                <div class="field-guide-item">
+                  <span class="fg-label">1. Butiran Perlindungan Insurans Kesihatan</span>
+                  <p>Pilih syarikat insurans/takaful perjalanan daripada senarai. <strong>Jika syarikat tiada dalam senarai, pilih "Lain-lain"</strong> dan taipkan nama syarikat, nombor polisi, serta tempoh perlindungan.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">2. Muat Naik Dokumen Sokongan (Lampiran)</span>
+                  <p>Muat naik salinan PDF/imej dokumen yang ditetapkan agensi (contoh: salinan halaman biodata pasport, jadual penerbangan pergi-balik, polisi insurans, borang sokongan dalaman jika diminta).</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">3. Kotak Perakuan Pemohon</span>
+                  <p>Baca pengakuan pematuhan pekeliling dan keselamatan, kemudian <strong>tandakan kotak perakuan</strong> bahawa semua maklumat yang dikemukakan adalah benar dan lengkap.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">4. Klik Simpan &amp; Hantar</span>
+                  <p>Klik <strong>Simpan</strong> untuk semakan draf atau klik <strong>Hantar</strong> untuk menghantar terus permohonan ke peti masuk HRMIS Penyokong / Ketua Jabatan.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="subtab-panel" id="subtab-pasca" hidden>
+              <div class="field-guide-grid">
+                <div class="field-guide-item">
+                  <span class="fg-label">1. Semakan Status Permohonan</span>
+                  <p>Pantau status di menu rekod: <em>Hantar untuk Kelulusan</em> &rarr; <em>Disokong</em> &rarr; <em>Lulus</em> (atau <em>Tidak Lulus</em>). Pastikan status bertukar kepada <strong>Lulus</strong> sebelum tarikh bertolak.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">2. Pindaan Maklumat</span>
+                  <p>Anda hanya boleh meminda maklumat dalam sistem <strong>selagi permohonan belum disahkan atau diluluskan</strong> oleh Pelulus (status masih <em>Hantar untuk kelulusan</em>).</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">3. Pembatalan Permohonan Diluluskan</span>
+                  <p>Jika perjalanan dibatalkan, permohonan yang sudah lulus boleh dibatalkan di HRMIS <strong>selewat-lewatnya sehari sebelum tarikh mula perjalanan</strong>. Permohonan yang sedang berjalan atau telah melepasi tarikh tidak boleh dibatalkan melalui sistem.</p>
+                </div>
+                <div class="field-guide-item">
+                  <span class="fg-label">4. Cetakan Surat Kelulusan</span>
+                  <p>Cetak salinan kelulusan dari HRMIS setelah diluluskan. Simpan satu salinan bersama dokumen perjalanan anda dan serahkan salinan kepada Unit Sumber Manusia (HR) jabatan jika diarahkan untuk rekod peribadi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Kalkulator Tarikh Akhir & Semakan Laluan HRMIS -->
+    <section class="section" id="kalkulator-tarikh">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 03</span>
+          <h2>Kalkulator Tarikh Akhir Mohon &amp; Semakan Laluan HRMIS</h2>
+          <p>Kira tarikh paling lewat anda perlu menghantar permohonan di HRMIS kepada Ketua Jabatan berdasarkan tarikh penerbangan serta polisi agensi anda.</p>
+        </div>
+
+        <div class="calculator-shell">
+          <div class="calc-mode-switch" role="tablist" aria-label="Mod Alat Interaktif HRMIS">
+            <button type="button" class="mode-btn active" data-mode="deadline" aria-selected="true">
+              1. Kalkulator Tarikh Akhir Hantar Ke Ketua Jabatan
+            </button>
+            <button type="button" class="mode-btn" data-mode="wizard" aria-selected="false">
+              2. Semakan Laluan &amp; Syarat Permohonan HRMIS
+            </button>
+          </div>
+
+          <!-- Mode 1: Kalkulator Tarikh Akhir -->
+          <div class="calc-grid" id="modeDeadline">
+            <form class="calc-form" id="deadlineCalcForm" novalidate>
+              <h3>Masukkan Jadual Perjalanan &amp; Polisi Agensi</h3>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="travelStartDate">Tarikh Mula Perjalanan (Bertolak)</label>
+                  <input type="date" id="travelStartDate" value="2027-01-25">
+                </div>
+                <div class="form-group">
+                  <label for="agencyPolicy">Tempoh Ketetapan Jabatan / Pekeliling</label>
+                  <select id="agencyPolicy">
+                    <option value="7">7 Hari Bekerja (Minimum PA Bil. 2/2026)</option>
+                    <option value="14" selected>14 Hari Bekerja (SOP Standard Agensi)</option>
+                    <option value="21">21 Hari Bekerja (SOP Ketat / Rujukan Awal)</option>
+                    <option value="30_cal">30 Hari Kalendar (1 Bulan Awal)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="weekendPattern">Hari Rehat Mingguan Negeri Bertugas</label>
+                  <select id="weekendPattern">
+                    <option value="sat_sun">Sabtu &amp; Ahad (Kebanyakan Negeri &amp; Persekutuan)</option>
+                    <option value="fri_sat">Jumaat &amp; Sabtu (Kedah, Kelantan, Terengganu)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="publicHolidaysCount">Bilangan Hari Kelepasan Am Dalam Tempoh</label>
+                  <input type="number" id="publicHolidaysCount" min="0" max="15" value="0">
+                  <small class="field-hint">Masukkan bilangan cuti umum (jika ada) di antara tarikh hantar dan tarikh bertolak.</small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="hasWorkingDays">Adakah perjalanan melibatkan Hari Bekerja?</label>
+                <select id="hasWorkingDays">
+                  <option value="ya">Ya — Perlu mohon &amp; lulus Cuti Rehat terlebih dahulu</option>
+                  <option value="tidak">Tidak — Sepenuhnya pada Hujung Minggu / Cuti Umum</option>
+                </select>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Kira Tarikh Akhir</button>
+                <button type="button" class="btn btn-ghost" id="resetDeadlineBtn">Set Semula</button>
+              </div>
+            </form>
+
+            <div class="calc-result-panel" id="deadlineResultPanel" aria-live="polite">
+              <!-- Populated by hrmis-keluar-negara.js -->
+            </div>
+          </div>
+
+          <!-- Mode 2: Wizard Semakan Laluan HRMIS -->
+          <div class="wizard-grid" id="modeWizard" hidden>
+            <form class="calc-form" id="hrmisWizardForm">
+              <h3>Profil Perjalanan Pegawai</h3>
+
+              <div class="form-group">
+                <label for="wizPurpose">Tujuan Perjalanan Ke Luar Negara</label>
+                <select id="wizPurpose">
+                  <option value="persendirian">Urusan Persendirian (Melancong, Umrah, Ziarah Keluarga)</option>
+                  <option value="kerap_sempadan">Berulang-Alik Kerap Ke Negara Sempadan (Singapura / Thailand / Brunei)</option>
+                  <option value="rasmi">Urusan Rasmi Kerajaan (Mesyuarat, Kursus, Persidangan)</option>
+                </select>
+              </div>
+
+              <div class="form-group" id="wizWorkdayGroup">
+                <label for="wizWorkdays">Adakah perjalanan melibatkan Hari Bekerja?</label>
+                <select id="wizWorkdays">
+                  <option value="ya">Ya, melibatkan hari bekerja</option>
+                  <option value="tidak">Tidak, hujung minggu / cuti umum sahaja</option>
+                </select>
+              </div>
+
+              <div class="form-group" id="wizLeaveStatusGroup">
+                <label for="wizLeaveApproved">Status Cuti Rehat di HRMIS</label>
+                <select id="wizLeaveApproved">
+                  <option value="lulus">Sudah dimohon dan diluluskan</option>
+                  <option value="belum">Belum dimohon / masih menunggu kelulusan</option>
+                </select>
+              </div>
+
+              <div class="form-group" id="wizCountryGroup">
+                <label for="wizCountryType">Status Negara Destinasi</label>
+                <select id="wizCountryType">
+                  <option value="biasa">Negara dibenarkan dalam senarai KDN</option>
+                  <option value="sekatan">Negara sekatan / larangan (cth. Israel, Korea Utara)</option>
+                </select>
+              </div>
+
+              <div class="form-group" id="wizInsuranceDaysGroup">
+                <label for="wizTripDays">Anggaran Tempoh Perjalanan (Hari)</label>
+                <input type="number" id="wizTripDays" min="1" max="365" value="7">
+                <small class="field-hint">Untuk semakan kelayakan perlindungan insurans Kerajaan (maks. 31 hari di bawah SR.2.4.1).</small>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Semak Laluan &amp; Tindakan</button>
+              </div>
+            </form>
+
+            <div class="calc-result-panel" id="wizardResultPanel" aria-live="polite">
+              <!-- Populated by hrmis-keluar-negara.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Jadual Perbandingan Kategori & Tempoh -->
+    <section class="section section-alt" id="jadual-tempoh">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 04</span>
+          <h2>Jadual Perbandingan Kategori &amp; Garis Masa Permohonan</h2>
+          <p>Rujukan pantas perbezaan jenis permohonan perjalanan ke luar negara serta perbandingan tempoh penghantaran mengikut pekeliling dan amalan agensi.</p>
+        </div>
+
+        <div class="table-card searchable-block">
+          <div class="table-header">
+            <h3>Jadual 1: Perbandingan Jenis Permohonan Keluar Negara</h3>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Aspek</th>
+                  <th>Urusan Persendirian Biasa<br><small>HRMIS: Kemudahan Lain</small></th>
+                  <th>Blanket Approval<br><small>HRMIS: Kemudahan Lain</small></th>
+                  <th>Urusan Rasmi Kerajaan<br><small>Saluran Rasmi Agensi</small></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Tujuan Layak</strong></td>
+                  <td>Melancong, Umrah/Haji, ziarah keluarga, urusan peribadi</td>
+                  <td>Kerap berulang-alik ke negara jiran bersempadan atas urusan berkala (bukan melancong biasa)</td>
+                  <td>Mesyuarat, kursus, persidangan, lawatan kerja atas arahan kerajaan</td>
+                </tr>
+                <tr>
+                  <td><strong>Negara Terlibat</strong></td>
+                  <td>Mana-mana negara dibenarkan KDN (kecuali negara larangan)</td>
+                  <td>Terhad kepada <strong>Singapura, Thailand, dan Brunei</strong> sahaja</td>
+                  <td>Mengikut lokasi program rasmi yang diluluskan</td>
+                </tr>
+                <tr>
+                  <td><strong>Keperluan Cuti Rehat</strong></td>
+                  <td><strong>Wajib lulus dahulu</strong> di HRMIS jika jatuh pada hari bekerja</td>
+                  <td>Tertakluk kepada hari bertugas / cuti jika tidak hadir bekerja</td>
+                  <td>Tidak menggunakan Cuti Rehat (bertugas rasmi)</td>
+                </tr>
+                <tr>
+                  <td><strong>Tempoh Kelulusan</strong></td>
+                  <td>Mengikut tarikh perjalanan yang dimohon</td>
+                  <td>Sah sehingga <strong>1 tahun / 31 Disember tahun semasa</strong></td>
+                  <td>Mengikut tarikh tugas rasmi &amp; perjalanan rasmi</td>
+                </tr>
+                <tr>
+                  <td><strong>Pelulus Utama</strong></td>
+                  <td>Ketua Jabatan / Pegawai Pelulus diturunkan kuasa</td>
+                  <td>Ketua Jabatan</td>
+                  <td>Ketua Jabatan / KSU / KSN / PM (ikut gred &amp; dasar semasa)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="table-card searchable-block mt-lg">
+          <div class="table-header">
+            <h3>Jadual 2: Panduan Tempoh Penghantaran Permohonan Kepada Ketua Jabatan</h3>
+            <span class="table-sub">Ringkasan rujukan masa sebelum tarikh bertolak</span>
+          </div>
+          <div class="table-responsive">
+            <table class="data-table compact-table">
+              <thead>
+                <tr>
+                  <th>Tahap / Rujukan</th>
+                  <th>Tempoh Minimum Sebelum Bertolak</th>
+                  <th>Kegunaan &amp; Catatan Penting</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="row-highlight">
+                  <td><strong>Pekeliling Am Bil. 2 Tahun 2026</strong><br><small>Kuat kuasa 1 Julai 2026</small></td>
+                  <td><strong>Sekurang-kurangnya 7 Hari Bekerja</strong></td>
+                  <td>Tempoh asas rasmi bagi permohonan lengkap &amp; telah disokong sebelum dikemukakan kepada Pegawai Pelulus.</td>
+                </tr>
+                <tr>
+                  <td><strong>SOP Standard Kementerian / Jabatan</strong><br><small>Garis panduan dalaman agensi</small></td>
+                  <td><strong>14 hingga 21 Hari Bekerja</strong></td>
+                  <td>Lazim ditetapkan oleh jabatan/kementerian (cth. KPM, KKM, JPN) bagi melancarkan sokongan penyelia &amp; semakan HR.</td>
+                </tr>
+                <tr>
+                  <td><strong>Cadangan Amalan Terbaik (Best Practice)</strong></td>
+                  <td><strong>30 Hari (1 Bulan) Lebih Awal</strong></td>
+                  <td>Memberi ruang selesa jika perlu memohon Cuti Rehat dahulu, membeli insurans, atau membuat pindaan dalam HRMIS.</td>
+                </tr>
+                <tr>
+                  <td><strong>Kes Kecemasan Sahaja</strong></td>
+                  <td><strong>Secepat Mungkin (Serta-merta)</strong></td>
+                  <td>Tertakluk budi bicara Ketua Jabatan dengan dokumen bukti kecemasan (cth. kematian/rawatan kritikal waris).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Insurans (SR.2.4.1), Dokumen Sokongan & Senarai Semak -->
+    <section class="section" id="dokumen-insurans">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 05</span>
+          <h2>Perlindungan Insurans (SR.2.4.1), Dokumen Sokongan &amp; Senarai Semak</h2>
+          <p>Pastikan dokumen sokongan serta perlindungan insurans kesihatan/perjalanan memenuhi syarat pekeliling sebelum menekan butang Hantar di HRMIS.</p>
+        </div>
+
+        <div class="two-column-layout">
+          <!-- Left: Syarat Insurans SR.2.4.1 -->
+          <div class="impact-panel searchable-block">
+            <h3>Syarat Kemudahan Insurans Perjalanan (MyPPSM SR.2.4.1)</h3>
+            <div class="impact-list">
+              <article class="impact-item">
+                <div class="impact-num">01</div>
+                <div>
+                  <h4>Tempoh Perlindungan Maksimum 31 Hari</h4>
+                  <p>Kemudahan perlindungan insurans perjalanan yang layak ditanggung/dituntut balik oleh Kerajaan adalah bagi tempoh perjalanan <strong>tidak melebihi 31 hari</strong> mulai tarikh bertolak.</p>
+                </div>
+              </article>
+              <article class="impact-item">
+                <div class="impact-num">02</div>
+                <div>
+                  <h4>Terhad Sekali Dalam Tahun Kalendar</h4>
+                  <p>Kemudahan bayaran balik premium insurans perjalanan atas urusan persendirian ini hanya boleh dinikmati <strong>sekali (1&times;) dalam setiap tahun kalendar</strong> bagi pegawai yang layak.</p>
+                </div>
+              </article>
+              <article class="impact-item">
+                <div class="impact-num">03</div>
+                <div>
+                  <h4>Syarikat Berdaftar &amp; Had Amaun</h4>
+                  <p>Polisi insurans/takaful hendaklah dibeli daripada syarikat berlesen yang berdaftar dengan Bank Negara Malaysia (BNM) dan mematuhi had amaun perlindungan dalam <strong>Lampiran SR.2.4.1(A)</strong>.</p>
+                </div>
+              </article>
+              <article class="impact-item">
+                <div class="impact-num">04</div>
+                <div>
+                  <h4>Tuntutan Bayaran Balik (Lampiran SR.2.4.1(C))</h4>
+                  <p>Pegawai membeli polisi terlebih dahulu dan mengemukakan tuntutan bayaran balik (<em>reimbursement</em>) kepada Ketua Jabatan menggunakan <strong>Lampiran SR.2.4.1(C)</strong> berserta resit asal dan kelulusan perjalanan.</p>
+                </div>
+              </article>
+              <article class="impact-item">
+                <div class="impact-num">05</div>
+                <div>
+                  <h4>Pilihan Syarikat Di HRMIS</h4>
+                  <p>Pada tab Bahagian III HRMIS, sekiranya nama syarikat insurans/takaful pilihan anda tiada dalam senarai dropdown, pilih pilihan <strong>"Lain-lain"</strong> dan nyatakan butiran polisi secara manual.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Right: Dokumen Sokongan & Checklist Interaktif -->
+          <div class="procedure-panel searchable-block">
+            <h3>Dokumen Sokongan &amp; Aliran Tindakan</h3>
+            <ol class="steps-timeline">
+              <li>
+                <strong>1. Salinan Halaman Biodata Pasport</strong>
+                <p>Imbasan jelas muka surat hadapan pasport antarabangsa yang masih sah tempoh (lazimnya baki sah laku sekurang-kurangnya 6 bulan).</p>
+              </li>
+              <li>
+                <strong>2. Jadual Penerbangan (Flight Itinerary)</strong>
+                <p>Salinan tempahan tiket penerbangan pergi dan balik atau jadual perjalanan pengangkutan rasmi.</p>
+              </li>
+              <li>
+                <strong>3. Polisi / Sijil Insurans Perjalanan</strong>
+                <p>Sijil perlindungan insurans/takaful yang menunjukkan tarikh perlindungan, negara destinasi, dan nama pegawai.</p>
+              </li>
+              <li>
+                <strong>4. Dokumen Tambahan Mengikut Agensi / Negara</strong>
+                <p>Surat pengesahan penyokong/Lampiran agensi (jika diwajibkan jabatan) atau sijil vaksinasi (cth. suntikan Meningococcal bagi tujuan Umrah).</p>
+              </li>
+            </ol>
+
+            <div class="checklist-box">
+              <div class="checklist-header-row">
+                <h4>Senarai Semak Sebelum Hantar HRMIS</h4>
+                <span class="checklist-progress" id="checklistProgress">0 / 6 selesai</span>
+              </div>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Permohonan dihantar mengikut tempoh (&ge; 7 hari bekerja atau SOP jabatan 14–30 hari)</span></label>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Cuti Rehat di HRMIS telah dimohon &amp; diluluskan (jika melibatkan hari bekerja)</span></label>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Kategori tepat dipilih (Persendirian Biasa vs Blanket Approval)</span></label>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Tarikh di luar negara, alamat penginapan &amp; no. telefon diisi lengkap</span></label>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Maklumat insurans perjalanan &amp; dokumen sokongan telah dimuat naik</span></label>
+              <label class="chk-row"><input type="checkbox" class="hrmis-chk"><span>Status disemak menjadi "Lulus" &amp; surat kelulusan dicetak sebelum bertolak</span></label>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Soalan Lazim (FAQ) -->
+    <section class="section section-alt" id="soalan-lazim">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-tag">Bahagian 06</span>
+          <h2>Soalan Lazim (FAQ) Permohonan Keluar Negara HRMIS</h2>
+          <p>Jawapan kepada persoalan utama berkaitan tempoh permohonan, Cuti Rehat, kategori perjalanan, dan penggunaan sistem HRMIS 2.0.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item searchable-block" open>
+            <summary>1. Berapa hari sebelum bertolak saya perlu hantar permohonan keluar negara kepada Ketua Jabatan?</summary>
+            <div class="faq-body">
+              <p>Mengikut <strong>Pekeliling Am Bilangan 2 Tahun 2026</strong> (berkuat kuasa 1 Julai 2026), permohonan yang lengkap dan disokong hendaklah dikemukakan kepada Pegawai Pelulus / Ketua Jabatan <strong>sekurang-kurangnya 7 hari bekerja</strong> sebelum tarikh mula perjalanan. Namun, kebanyakan kementerian dan jabatan mengekalkan SOP dalaman antara <strong>14 hingga 21 hari bekerja (atau 1 bulan)</strong> lebih awal. Rujuk Unit HR agensi anda dan sentiasa kemukakan mengikut tempoh yang lebih awal.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>2. Jika saya ke luar negara pada hari Sabtu, Ahad atau Cuti Umum sahaja, adakah perlu mohon Cuti Rehat di HRMIS?</summary>
+            <div class="faq-body">
+              <p><strong>Tidak wajib mohon Cuti Rehat</strong> jika keseluruhan perjalanan tidak melibatkan hari bekerja biasa. Namun, anda <strong>tetap wajib memohon kelulusan perjalanan ke luar negara</strong> di dalam HRMIS (Submodul Kemudahan Lain) dan mendapat kelulusan Ketua Jabatan sebelum bertolak.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>3. Saya ingin bercuti hujung minggu ke Singapura atau Thailand. Bolehkah saya pilih "Blanket Approval"?</summary>
+            <div class="faq-body">
+              <p><strong>Tidak boleh.</strong> Kategori <em>Blanket Approval</em> hanya khusus untuk pegawai yang kerap berulang-alik ke Singapura, Thailand, atau Brunei atas urusan berkala (contohnya tinggal bersempadan atau urusan keluarga kerap). Jika tujuan anda hanyalah untuk <strong>melancong</strong> atau lawatan sekali-sekala, anda mesti memilih kategori <strong>Urusan Persendirian (Biasa)</strong>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>4. Apa yang perlu dibuat jika nama syarikat insurans perjalanan saya tiada dalam senarai HRMIS?</summary>
+            <div class="faq-body">
+              <p>Pada tab <strong>Bahagian III (Maklumat Insurans)</strong> di HRMIS, pilih pilihan <strong>"Lain-lain"</strong> daripada senarai syarikat insurans, kemudian masukkan nama syarikat insurans/takaful yang berdaftar dengan BNM beserta nombor polisi dan tarikh perlindungan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>5. Bolehkah saya membuat pindaan atau membatalkan permohonan yang telah dihantar atau diluluskan?</summary>
+            <div class="faq-body">
+              <p><strong>Pindaan:</strong> Boleh dilakukan selagi permohonan belum disahkan atau diluluskan oleh Pelulus (status masih <em>Hantar untuk kelulusan</em>).<br><strong>Pembatalan:</strong> Permohonan yang telah diluluskan boleh dibatalkan menerusi HRMIS <strong>selewat-lewatnya sehari sebelum tarikh mula perjalanan</strong>. Sekiranya tarikh mula perjalanan telah tiba atau berlalu, sistem tidak lagi membenarkan pembatalan.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>6. Adakah Surat Pekeliling Am Bilangan 3 Tahun 2012 masih digunakan?</summary>
+            <div class="faq-body">
+              <p>Berkuat kuasa <strong>1 Julai 2026</strong>, Surat Pekeliling Am Bilangan 3 Tahun 2012 bersama pindaannya telah dibatalkan dan digantikan dengan <strong>Pekeliling Am Bilangan 2 Tahun 2026</strong> mengenai Tatacara Permohonan Perjalanan Pegawai ke Luar Negara Atas Urusan Persendirian.</p>
+            </div>
+          </details>
+
+          <details class="faq-item searchable-block">
+            <summary>7. Berapa kali saya boleh menuntut bayaran balik insurans perjalanan luar negara daripada Kerajaan?</summary>
+            <div class="faq-body">
+              <p>Di bawah <strong>MyPPSM Ceraian SR.2.4.1</strong>, kemudahan perlindungan insurans perjalanan atas urusan persendirian terhad kepada <strong>sekali (1&times;) dalam setiap tahun kalendar</strong> dan bagi tempoh perjalanan yang <strong>tidak melebihi 31 hari</strong> mulai tarikh bertolak.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <h4>Portal Panduan HRMIS: Permohonan Keluar Negara</h4>
+        <p>Berdasarkan Pekeliling Am Bilangan 2 Tahun 2026 (menggantikan SPA Bil. 3/2012), Manual Pengguna Submodul Kemudahan Lain HRMIS 2.0 (JPA), dan Pekeliling Perkhidmatan Sumber Manusia (MyPPSM) Ceraian SR.2.4.1.</p>
+      </div>
+      <div class="footer-disclaimer">
+        <p><strong>Penafian:</strong> Laman web ini disediakan sebagai panduan rujukan pegawai awam dan alat kiraan tarikh anggaran sahaja. Sebarang permohonan rasmi hendaklah mematuhi SOP dalaman Kementerian/Jabatan masing-masing serta arahan terkini Jabatan Perkhidmatan Awam (JPA).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="hrmis-keluar-negara.js"></script>
+</body>
+</html>
